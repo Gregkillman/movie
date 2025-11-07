@@ -1,0 +1,38 @@
+GET http://localhost:3000/api/actor/11
+
+###
+
+GET   http://localhost:3000/api/actor
+
+###
+
+GET http://localhost:3000/api/genre
+
+####
+
+GET http://localhost:3000/api/movie
+
+###
+GET http://localhost:3000/api/production
+
+###
+
+GET http://localhost:3000/api/streaming_platform
+
+
+###
+GET http://localhost:3000/api/movie/1
+
+###
+GET http://localhost:3000/api/actor/sort/last_name
+
+###
+GET http://localhost:3000/api/director/1
+
+###
+GET http://localhost:3000/api/director/sort/last_name
+
+###
+GET http://localhost:3000/api/genre/sort/date_created
+
+###
